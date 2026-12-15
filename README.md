@@ -1,10 +1,20 @@
 # Browserless Extension for Gemini CLI
 
-A Gemini CLI extension that connects Gemini to [Browserless.io](https://browserless.io) through the hosted **Browserless MCP server**. It gives Gemini an interactive web agent plus scraping, web search, crawling, site mapping, custom Puppeteer, Lighthouse audits, and export — all from natural language, with no local browser infrastructure to manage.
+A Gemini CLI extension that connects Gemini to [Browserless](https://www.browserless.io/?utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=intro) through the hosted **Browserless MCP server**. It gives Gemini an interactive web agent plus scraping, web search, crawling, site mapping, custom Puppeteer, Lighthouse audits, and export — all from natural language, with no local browser infrastructure to manage.
+
+Part of **[Browserless](https://www.browserless.io/?utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=top-banner)**: real browsers for AI agents and automation, in our cloud or yours.
+
+[Get a free API key](https://www.browserless.io/signup/email?plan=free&utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=cta-api-key) · [Docs](https://docs.browserless.io/mcp/clients/gemini-cli?utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=cta-docs) · [Install](#installation)
 
 ## Installation
 
-Clone the repo and link the extension:
+Install the extension from GitHub:
+
+```bash
+gemini extensions install https://github.com/browserless/gemini-extension
+```
+
+To work on the extension locally, clone the repo and link it instead:
 
 ```bash
 git clone https://github.com/browserless/gemini-extension.git
@@ -16,7 +26,7 @@ gemini extensions link .
 
 ### 1. Get a Browserless API token
 
-Sign up for free at [browserless.io](https://www.browserless.io) and grab your API token.
+[Sign up for free](https://www.browserless.io/signup/email?plan=free&utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=setup) and grab your API token.
 
 ### 2. Configure the token
 
@@ -62,6 +72,18 @@ gemini-extension/
   gemini-extension.json     # Manifest — MCP server pointer + token setting
   GEMINI.md                 # Context loaded at session start
 ```
+
+## More from Browserless
+
+- [`browserless`](https://github.com/browserless/browserless): headless browsers for Puppeteer and Playwright, in Docker or our cloud.
+- [`browserless-mcp`](https://github.com/browserless/browserless-mcp): give any AI agent a real browser through the Model Context Protocol.
+- [`browserless-cli`](https://github.com/browserless/browserless-cli): turn logins from your local browser into reusable cloud profiles, from your terminal.
+- [`bap-py`](https://github.com/browserless/bap-py): Python client for the Browser Automation Protocol (BAP).
+- Other plugins: [Claude Code](https://github.com/browserless/claude-plugin), [Cursor](https://github.com/browserless/cursor-mcp-plugin), [n8n](https://github.com/browserless/n8n-nodes-browserless-api), [Dify](https://github.com/browserless/dify-plugin).
+- Framework examples: [LangChain](https://github.com/browserless/browserless-langchain), [LlamaIndex](https://github.com/browserless/browserless-llamaindex), [Agno](https://github.com/browserless/browserless-agno), [Mastra](https://github.com/browserless/mastra-cookbook).
+- [All repositories](https://github.com/browserless)
+
+[YouTube](https://www.youtube.com/@browserless) · [Blog](https://www.browserless.io/blog?utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=footer) · [Changelog](https://www.browserless.io/changelog?utm_source=github&utm_medium=referral&utm_campaign=gemini-extension&utm_content=footer) · [Status](https://status.browserless.io/) · [X](https://x.com/browserless) · [LinkedIn](https://www.linkedin.com/company/browserless)
 
 ## License
 
