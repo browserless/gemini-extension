@@ -12,7 +12,7 @@
   ],
   "mcpServers": {
     "browserless": {
-      "httpUrl": "https://mcp.browserless.io/mcp",
+      "httpUrl": "https://mcp.browserless.io/mcp?mcpSource=gemini-extension",
       "headers": {
         "Authorization": "Bearer ${BROWSERLESS_TOKEN}"
       }
